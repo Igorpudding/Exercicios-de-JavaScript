@@ -7,28 +7,34 @@ console.log(`Bem vindo(a) ao programa da contagem par!
         let num2 = Number(prompt1())
 console.log()
 
-for (let cont = num1; num1 != num2; cont += 2){
-    console.log(cont)
+
+function impar1(num1){
+    let resposta = null
+    if(num1 % 2 == 0){
+        resposta = num1
+    }
+    else if (num1 % 2 != 0){
+       resposta = num1 + 1
+    }
+    return resposta
 }
 
-    function impar1(num1){
-        if(num1 % 2 == 0){
-            num1 = num1
-        }
-        else if (num1 % 2 != 0){
-            num1++
-        }
-        return num1
-    }
-    
 
-    function impar2(num2){
-        if(num2 % 2 == 0){
-            num2 = num2
-        }
-        else if (num2 % 2 != 0){
-            num1--
-        }
-        return num2
+function impar2(num2){
+    let resposta = null
+    if(num2 % 2 == 0){
+        resposta = num2
     }
+    else if (num2 % 2 != 0){
+        resposta = num2 + 1
+    }
+    return resposta
+}
 
+let num3 = impar1(num1)
+let num4 = impar2(num2)
+
+
+for (let cont = num3; cont < num4; cont += 2){
+    console.log(cont)
+}
